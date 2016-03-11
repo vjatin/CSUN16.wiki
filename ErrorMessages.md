@@ -3,7 +3,7 @@
 //  test
 //
 //  Created by Jatin K Vaishnav on 03/21/16.
-//  Copyright © 2015 Jatin K Vaishnav. All rights reserved.
+//  Copyright © 2016 Jatin K Vaishnav. All rights reserved.
 //
 
 import UIKit
